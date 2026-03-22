@@ -1,0 +1,369 @@
+1°) Escrever um algoritmo que leia o nome e as três notas obtidas por um aluno durante o semestre. Calcular a sua média (aritmética), 
+informar o nome e sua menção aprovado (media >= 7), Reprovado (media <= 5) e Recuperação (media entre 5.1 a 6.9).
+
+Algoritmo "MédiadoAluno"
+Var
+nome:caractere
+n1,n2,n3,media:real
+Inicio
+escreval("Média Do Aluno: ")
+escreval("Digite o nome do aluno: ")
+leia(nome)
+escreval ("Digite a primeira nota: ")
+leia(n1)
+escreval ("Digite a segunda nota: ")
+leia(n2)
+escreval ("Digite a terceira nota: ")
+leia(n3)
+media <- (n1+n2+n3)/3
+se media >=7 entao
+escreval("O Aluno ",nome," está Aprovado com média ", media)
+fimse
+se media <=5 entao
+escreval("O Aluno ",nome," está Reprovado com média ", media)
+fimse
+se (media>=5.1) e (media<=6.9) entao
+escreval("O Aluno ",nome," está na Recuperação com média ", media)
+fimse
+Fimalgoritmo
+
+2°) Escrever um algoritmo que leia dois valores inteiros distintos e informe qual é o maior.
+
+Algoritmo "lerdoivalores"
+Var
+num1,num2:real
+Inicio
+escreva("digite o primeiro número: ")
+leia(num1)
+escreva("digite o segundo número: ")
+leia(num2)
+se num1 > num2 entao
+escreva("o primeiro número ",num1," é maior que o segundo",num2)
+senao
+escreva("o segundo número",num2," é maior que o primeiro",num1)
+fimse
+Fimalgoritmo
+
+3°) Elabore um algoritmo que leia do teclado o sexo de uma pessoa. Se o sexo digitado for M ou F, escrever na tela “Sexo válido!”. 
+Caso contrário, informar “Sexo inválido".
+
+Algoritmo "sexo"
+Var
+sexo:caractere
+Inicio
+escreva("digite a letra correspondente ao sexo M ou F: ")
+leia(sexo)
+se sexo="M,F" entao
+escreva("sexo válido: ")
+senão
+escreva("sexo inválido: ")
+fimse
+Fimalgoritmo
+
+4°)Elabore um algoritmo que leia dois números inteiros e mostre o resultado da diferença do maior valor pelo menor.
+
+Algoritmo "Maior valor pelo Menor"
+Var
+val1,val2:inteiro
+Inicio
+escreva("digite o primeiro valor: ")
+leia(val1)
+escreva("digite o segundo valor: ")
+leia(val2)
+se (val1 > val2) então
+escreva("o resultado da diferença ",val1," é maior que",val2,":")
+senão
+escreva("o resultado da diferença ",val2," é maior que",val1,":")
+fimse
+Fimalgoritmo
+
+5°) Elabore um algoritmo a ler 4 notas de um aluno (de 1 a 10). Após calcular a média das notas, apresentar a mensagem “Aprovada” 
+se o aluno tiver obtido média maior ou igual a 6, caso contrário, apresentar “Reprovado”.
+
+Algoritmo "nota de aluno"
+Var
+n1,n2,n3,n4,media:real
+Inicio
+escreva("digite o valor da primeira nota de 1 a 10:")
+leia (n1)
+escreva("digite o valor da segunda nota de 1 a 10:")
+leia (n2)
+escreva("digite o valor da terceira nota de 1 a 10:")
+leia (n3)
+escreva("digite o valor da quarta nota de 1 a 10:")
+leia (n4)
+media <-(n1+n2+n3+n4)/4
+se (media >= 6) entao
+escreva("o aluno foi aprovado.")
+senao
+escreva("o aluno foi reprovado.")
+fimse
+Fimalgoritmo
+
+6°) Altere o algoritmo anterior para que seja lido do teclado, além das notas, o sexo do aluno (M ou F). Se for masculino, 
+o resultado deverá ser precedido de “Caro aluno, seu resultado é: “. Se for feminino, o resultado deverá ser precedido de “Cara aluna, seu resultado é.
+
+Algoritmo "notas e sexo"
+Var
+n1,n2,n3,n4,media:real
+sexo:caractere
+Inicio
+escreval("digite o valor da primeira nota de 1 a 10:")
+leia(n1)
+escreval("digite o valor da segunda nota de 1 a 10:")
+leia(n2)
+escreval("digite o valor da terceira nota de 1 a 10:")
+leia(n3)
+escreval("digite o valor da quarta nota de 1 a 10:")
+leia(n4)
+escreval("digite o sexo do aluno:")
+leia(sexo)
+media <-(n1+n2+n3+n4)/4
+se (media>=6) entao
+se sexo="m" entao
+escreval("caro aluno seu resultado e aprovado:")
+senao
+escreval("cara aluna seu resultado e aprovada:")
+fimse
+senao
+se sexo="m" entao
+escreval("caro aluno seu resultado e reprovado:")
+senao
+escreval("cara aluna seu resultado e reprovada:")
+fimse
+fimse
+Fimalgoritmo
+
+7°) A escola “APRENDER” faz o pagamento de seus professores por hora/aula. Faça um algoritmo que calcule e exiba o salário de um professor. 
+Sabe-se que o valor da hora/aula segue a tabela abaixo:
+Professor Nível 1 R$12,00 por hora/aula
+Professor Nível 2 R$17,00 por hora/aula
+Professor Nível 3 R$25,00 por hora/aula
+
+Algoritmo "Quantos Professor Ganha Por Horas, Aulas"
+Var
+nivel,horas:inteiro
+Inicio
+escreva("digite o nível do professor (1/2/3):")
+leia(nivel)
+escreva("digite o número de horas trabalhadas:")
+leia(horas)
+se nivel=1 entao
+escreval("o professor ganha",horas*12)
+senao
+se nivel=2 entao
+escreval("o professor ganha",horas*17)
+senao
+se nivel=3 entao
+escreva("o professor ganha",horas*25)
+fimse
+fimse
+fimse
+FimAlgoritmo
+
+8°) Elabore um algoritmo que leia 5 valores inteiros e apresente na tela o maior e o menor deles.
+
+algoritmo "Maior valor e Menor valor"
+var
+valores: vetor [1..5] de inteiro
+Maior, menor, contador: inteiro
+inicio
+para contador de 1 ate 5 faca
+escreva("Digite o ",contador," valor: ")
+leia(valores[contador])
+se (valores[contador]>maior) entao
+maior<-valores[contador]
+fimse
+se (valores[contador]<menor) entao
+menor<-valores[contador]
+fimse
+fimpara
+escreval("Maior valor: ",maior)
+escreval("Menor valor: ", menor)
+fimalgoritmo
+
+9°) Faça um algoritmo que leia um número e mostre uma mensagem indicando se este número é par ou ímpar e 
+se é positivo ou negativo.
+
+Algoritmo "Número Par ou Impar e Positivo ou Negativo"
+Var
+ num:inteiro
+Inicio
+  escreval("Digite o número:")
+  leia(num)
+  se(num%2)=0 entao
+  escreval("O número é Par")
+  senao
+  escreval("O número é Impar")
+  fimse
+  se(num>=0) entao
+  escreval("O número é Positivo")
+  senao
+  escreval("O número é Negativo")
+  fimse
+FimAlgoritmo
+
+10°) Dados três valores X, Y e Z, verificar se eles podem ser os comprimentos dos lados de um triângulo e, se forem 
+verificar se é um triângulo equilátero, isósceles ou escalenos. Se eles não formarem um triângulo, escrever a mensagem. 
+Considere as seguintes propriedades:
+•O comprimento de cada lado em um triângulo é menor que a soma dos outros dois lados;
+•Equiláteros: tem os comprimentos dos três lados iguais;
+•Isósceles: tem os comprimentos de dois lados iguais;
+•escaleno: tem os comprimentos dos três lados diferentes.
+
+Algoritmo "Lados de Triangulo"
+Var
+ x,y,z:real
+Inicio
+  escreva("entre com o valor de a: ")
+  leia(x)
+  escreva("entre com o valor de b: ")
+  leia(y)
+  escreva("entre com o valor de c: ")
+  leia(z)
+  se (x<y+z) e (y<x+z) e (z<x+y) entao
+  escreval("Estes valores formam um triangulo")
+  se (x=y) e (y=z) entao
+  escreva("Triangulo Equilátero")
+  senao
+  se (x=y) ou (y=z) ou (x=z) entao
+  escreva("Triângulo Isósceles")
+  senao
+  escreva("Triangulo Escaleno")
+  fimse
+  fimse
+  senao
+  escreva("Estes valores não formam um triângulo")
+  fimse
+fimalgoritmo
+
+11°) Construa um algoritmo que calcule o peso ideal de uma pessoa. Dados de entrada: altura e sexo. Fórmulas para cálculo do peso:
+peso ideal de homem = (72,7 x altura) - 58 peso ideal da mulher = (62,1 x altura) - 44,7 (h = altura).
+
+Algoritmo "Pesoideal"
+Var
+  sexo:caractere
+  altura,pesoideal:real
+Inicio
+  escreva("Digite o sexo: ")
+   leia(sexo)
+  escreva("Digite a altura: ")
+   leia(altura)
+  se(sexo="F") entao
+  pesoideal<- (62.1*altura) - 44.7
+  senao se(sexo="M") entao
+  pesoideal<- (72.7*altura) - 58
+  fimse
+  limpatela
+  escreval("Sexo: ",sexo)
+  escreval("Altura: ",altura)
+  escreval("Peso ideal: ",pesoideal," Kg")
+Fimalgoritmo
+
+12°) Escrever um algoritmo que lê um valor em reais e calcule qual o menor número possível de notas de 100, 50, 10, 5 e 1 em que o 
+valor lido pode ser decomposto. Escrever o valor lido e a relação de notas necessárias.
+
+Algoritmo "Notas consideradas 100,50,20,10,5,2,1"
+Var
+  c,cin,vint,dez,cinco,dois,um,troco:real
+Inicio
+  Escreva("Menos troco possivel")
+  Escreval
+  Escreva("Digite o valor que deseja decompor: ")
+    leia(troco)
+  c<-(troco/100)
+  cin<-((troco-c)/50)
+  vint<-((troco-c-cin)/20)
+  dez<-((troco-c-cin-vint)/10)
+  cinco<-((troco-c-cin-vint-dez)/5)
+  dois<-((troco-c-cin-vint-dez-cinco)/2)
+  um<-((troco-c-cin-vint-dez-cinco-dois)/1)
+  Escreval("O valor ",troco," pode ser decomposto da seguinte forma:")
+  Escreval("Notas de 100:",c, " Notas de 50:",cin, " Notas de 20:",vint)
+  Escreval("Notas de 10:",dez, " Notas de 5:",cinco, " Notas de 2:",dois)
+  Escreva("Notas de um:",um,".")
+Fimalgoritmo
+
+13°) Num determinado Estado, para transferências de veículos, o DETRAN cobra uma taxa de 1% para carros fabricados antes de 1990 e 
+uma taxa de 1.5% para os fabricados de 1990 em diante, taxa esta incidindo sobre o valor de tabela do carro. O algoritmo abaixo lê o 
+ano e o preço do carro e a seguir calcula e imprime imposto a ser pago.
+
+Algoritmo "Detran"
+Var
+  valorcarro,impostopagar:real
+  anocarro:inteiro
+Inicio
+escreval("Informe o Ano do Veículo: ")
+leia(anocarro)
+escreval("Informe o Preço do Veículo em R$: ")
+leia(valorcarro)
+se (anocarro < 1990) entao
+    impostopagar <- valorcarro *1.0
+senao
+    impostopagar <- valorcarro *1.5
+fimse
+    escreval("O valor de Imposto a a Pagar é R$: ",impostopagar)
+FimAlgoritmo
+
+14°) Uma empresa concederá um aumento de salário aos seus funcionários, variável de acordo com o cargo, conforme a tabela abaixo. 
+Faça um algoritmo que leia o salário e o cargo de um funcionário e calcule o novo salário. Se o cargo do funcionário não estiver na tabela, 
+ele deverá, então, receber 40% de aumento. Mostre o salário antigo, o novo salário e a diferença.
+Código Cargo Percentual
+101 Gerente 10%
+102 Engenheiro 20%
+103 Técnico 30%
+
+Algoritmo "Salário"
+Var
+cargo:caractere
+salario, novo_salario: real
+Inicio
+escreval("Digite seu Sálario atual: ")
+leia (salario)
+escreval("Digete seu Cargo: ")
+leia (cargo)
+se (cargo = "Gerente") entao
+novo_salario <- salario * 1.1
+senao
+se (cargo = "Engenheiro") entao
+novo_salario <- salario * 1.2
+senao
+se (cargo = "Tecnico") entao
+novo_salario <- salario * 1.3
+senao
+novo_salario * 1.4
+fimse
+fimse
+fimse
+escreval("Seu cargo é: ",Cargo,". Seu salário atual: ",salario,". Seu novo salário: ",novo_salario,". A diferença do seu salário para o novo salario: ",novo_salario-salario)
+Fimalgoritmo
+
+15°) Um banco concederá um crédito especial aos seus clientes, variável com o saldo médio no último ano. Faça um algoritmo que leia o saldo 
+médio de um cliente e calcule o valor do crédito de acordo com a tabela abaixo. Mostre uma mensagem informando o saldo médio e o valor do crédito.
+Saldo médio Percentual
+de 0 a 200 nenhum crédito
+de 201 a 400 20% do valor do saldo médio
+de 401 a 600 30% do valor do saldo médio
+acima de 601 40% do valor do saldo médio
+
+Algoritmo "Crédito"
+Var
+saldo_medio, credito: real
+Inicio
+escreva ("Informe o valor do saldo médio: ")
+leia (saldo_medio)
+se saldo_medio <= 200 entao
+credito <- 0
+senao
+se (saldo_medio <= 400) entao
+credito <- saldo_medio * 0.2
+senao
+se (saldo_medio <= 600) entao
+credito <- saldo_medio * 0.3
+senao
+credito <- saldo_medio * 0.4
+fimse
+fimse
+fimse
+escreval ("Saldo médio:",saldo_medio," crédito:",credito)
+Fimalgoritmo
